@@ -17,6 +17,7 @@
     ./screenshot.png
     ./book
     ./docs
+    (fs.difference ./runtime (fs.unions [ ./runtime/themes/amberwood.toml ]))
     ./runtime
     ./flake.lock
     (fs.fileFilter (file: lib.strings.hasInfix ".git" file.name) ./.)
