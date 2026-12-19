@@ -17,8 +17,8 @@
     ./screenshot.png
     ./book
     ./docs
+    # helix-view embeds amberwood.toml at compile time.
     (fs.difference ./runtime (fs.unions [ ./runtime/themes/amberwood.toml ]))
-    ./runtime
     ./flake.lock
     (fs.fileFilter (file: lib.strings.hasInfix ".git" file.name) ./.)
     (fs.fileFilter (file: file.hasExt "svg") ./.)
